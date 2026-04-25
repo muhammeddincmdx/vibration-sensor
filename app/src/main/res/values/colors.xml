@@ -1,0 +1,15 @@
+<resources>
+    <color name="screen_background">#F4F7F1</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="accent">#1F8A70</color>
+    <color name="accent_dark">#186854</color>
+    <color name="hero_card">#123A33</color>
+    <color name="hero_text">#F7FFF9</color>
+    <color name="hero_subtext">#CDE7DE</color>
+    <color name="chart_fill">#332DAA84</color>
+    <color name="chart_grid">#D6E4DD</color>
+    <color name="ic_launcher_background">#D8F4EA</color>
+    <color name="pill_background">#DDF3EA</color>
+    <color name="text_primary">#18332E</color>
+    <color name="text_secondary">#5D746E</color>
+</resources>
