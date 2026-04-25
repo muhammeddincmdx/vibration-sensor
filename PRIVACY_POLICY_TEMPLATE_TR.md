@@ -24,6 +24,6 @@
 
 ## İletişim
 
-- Destek e-postası: `destek@example.com`
+- Destek e-postası: `mdstudiohelp@gmail.com`
 
 Bu taslak yayın öncesi gerçek şirket/adres/e-posta ve kullanılan servisler ile güncellenmelidir.
